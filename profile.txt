@@ -10,4 +10,20 @@ Github                  : github.com/fridaputtri
 Alamat                  : Bandar lor, Gang Balong, No. 17A, Kota Kediri
 
 Tentang Saya :
-Saya adalah mahasiswa teknik informatika semester 4 pada tahun 2026 di Universitas Cahaya Surya.
+Saya adalah mahasiswa teknik informatika semester 4 pada tahun 2026 di Universitas Cahaya Surya 
+
+Pendidikan :
+1. S1 Teknik Informatika Universitas Cahaya Surya
+   2024 - 2028
+2. SMAN 1 Kediri
+   2021 - 2024
+
+Pengalaman Kerja
+1. Shopee Affiliate 
+
+Keahlian Teknis
+1. C++
+2. php
+3. Python
+4. HTML
+
