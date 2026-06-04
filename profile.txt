@@ -1,0 +1,13 @@
+Nama                    : Frida Putri Eka A.
+NIM                     : 24100005
+Tempat Tanggal Lahir    : Kediri, 05 Maret 2005 
+Jenis Kelamin           : Perempuan
+Status                  : Balum Menikah
+
+Kontak                  : +62 858-0693-0426
+Email                   : frida.putri0503@gmail.com
+Github                  : github.com/fridaputtri
+Alamat                  : Bandar lor, Gang Balong, No. 17A, Kota Kediri
+
+Tentang Saya :
+Saya adalah mahasiswa teknik informatika semester 4 pada tahun 2026 di Universitas Cahaya Surya.
